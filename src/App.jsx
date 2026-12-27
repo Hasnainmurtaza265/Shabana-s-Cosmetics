@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ShoppingBag, Menu, X, Sparkles, ArrowUpRight, Instagram, Heart, Volume2, VolumeX, Plus, Minus, Check } from 'lucide-react';
+import { ShoppingBag, Menu, X, Sparkles, ArrowUpRight, MessageCircle, Heart, Volume2, VolumeX, Plus, Minus, Check } from 'lucide-react';
 
 const products = [
   { id: 1, name: 'Velvet Rose Wax', category: 'Signature Collection', price: 1299, note: 'A soft, romantic ritual', tone: 'rose', tag: 'BESTSELLER' },
@@ -101,7 +101,7 @@ export default function App() {
 
       <section className="ritual section-pad" id="ritual"><div className="ritual-inner reveal"><span className="eyebrow">SLOW DOWN. SOAK IT IN.</span><h2>Your time is<br/><em>your own.</em></h2><p>Make space for the little things that make you feel like you.</p><a className="light-btn" href="#collection">Find your ritual <ArrowUpRight size={17}/></a><span className="ritual-star star-one">✳</span><span className="ritual-star star-two">✧</span></div></section>
 
-      <section className="newsletter section-pad"><div className="newsletter-copy"><span className="eyebrow">A LITTLE NOTE IN YOUR INBOX</span><h2>Stay in the <em>glow.</em></h2><p>Follow along for new drops, lovely updates and little reminders to take a moment.</p></div><a className="primary-btn" href={whatsapp} target="_blank" rel="noreferrer"><Instagram size={17}/> Say hello on WhatsApp <ArrowUpRight size={17}/></a></section>
+      <section className="newsletter section-pad"><div className="newsletter-copy"><span className="eyebrow">A LITTLE NOTE IN YOUR INBOX</span><h2>Stay in the <em>glow.</em></h2><p>Follow along for new drops, lovely updates and little reminders to take a moment.</p></div><a className="primary-btn" href={whatsapp} target="_blank" rel="noreferrer"><MessageCircle size={17}/> Say hello on WhatsApp <ArrowUpRight size={17}/></a></section>
     </main>
     <footer className="footer"><a className="brand footer-brand" href="#home"><span className="brand-mark">S</span><span>SHABANA'S<small>COSMETICS</small></span></a><p>Beauty in every detail. Made with love.</p><div><a href="#collection">Shop</a><a href="#story">Our Story</a><a href={whatsapp} target="_blank" rel="noreferrer">Contact</a></div><small>© {new Date().getFullYear()} Shabana's Cosmetics. All rights reserved.</small></footer>
 
