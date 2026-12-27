@@ -84,7 +84,6 @@ function Scene({ tone }) {
 export default function ProductScene({ tone = 'rose', small = false }) {
   return <div className={small ? 'real3d-product real3d-small' : 'real3d-product'}>
     <Canvas shadows dpr={[1, 1.7]} camera={{ position: [0, 0, small ? 5.5 : 5.1], fov: 36 }}>
-      <color attach="background" args={['#000000']} />
       <Scene tone={tone} />
     </Canvas>
   </div>;
