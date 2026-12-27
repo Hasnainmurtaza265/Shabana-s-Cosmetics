@@ -18,7 +18,8 @@
     "three": "latest",
     "@react-three/fiber": "latest",
     "@react-three/drei": "latest",
-    "gsap": "latest"
+    "gsap": "latest",
+    "motion": "latest"
   },
   "devDependencies": {}
 }
