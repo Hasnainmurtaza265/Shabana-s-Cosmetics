@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ShoppingBag, Menu, X, Sparkles, ArrowUpRight, MessageCircle, Heart, Volume2, VolumeX, Plus, Minus, Check } from 'lucide-react';
+import ProductScene from './components/ProductScene.jsx';
 
 const products = [
   { id: 1, name: 'Velvet Rose Wax', category: 'Signature Collection', price: 1299, note: 'A soft, romantic ritual', tone: 'rose', tag: 'BESTSELLER' },
@@ -10,14 +11,7 @@ const products = [
 const money = n => 'Rs. ' + n.toLocaleString('en-PK');
 
 function WaxJar({ tone = 'rose', small = false }) {
-  return <div className={`jar-scene ${small ? 'jar-small' : ''}`} aria-label="Decorative wax jar">
-    <div className="jar-shadow" />
-    <div className="jar-lid"><span /></div>
-    <div className={`jar-body ${tone}`}>
-      <div className="jar-gloss" /><div className="jar-label"><small>SHABANA'S</small><b>COSMETICS</b><i>beauty ritual</i></div>
-    </div>
-    <div className="jar-base" />
-  </div>;
+  return <ProductScene tone={tone} small={small} />;
 }
 
 export default function App() {
